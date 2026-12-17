@@ -1,0 +1,14 @@
+PASS 1  Private seller routes denied, unconfigured payments closed, cross-origin write denied
+PASS 2  Add, change price and stock, reject stale edit, archive
+PASS 3  Rechecked price, available quantity and duplicate lines
+PASS 4  Ocean Swirl last item, shoppers A and B HTTP 200 and 409, one reservation, 0 available
+PASS 5  Failed payment twice, 1 restored, late simulation could not change state
+PASS 6  Canceled and expired reservations each returned exactly one unit
+PASS 7  Paid $12.00 + $4.50 shipping + $0.96 sample tax = $17.46. Replay safe and original price preserved
+PASS 8  Mock Stripe, invalid signature rejected and unpaid session kept unfulfilled
+PASS 9  Mock Stripe, decline closed session, duplicate event did not double-credit
+PASS 10  Mock Stripe, cancellation followed by expiry released once
+PASS 11  Mock Stripe, repeated signed success, verified totals, one debit, encrypted customer field omitted from guest receipt
+PASS 12  Simulated trusted identity required a second factor. Replayed code, other identity and altered cookie denied
+PASS 13  Live-mode key rejected
+Only local SQLite and simulated provider responses. No charges or network payments.
